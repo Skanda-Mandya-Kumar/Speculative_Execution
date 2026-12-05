@@ -1,0 +1,9 @@
+name: Build and test
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 python/test_model.py
+      - run: cmake -S . -B build && cmake --build build && ./build/simulator
