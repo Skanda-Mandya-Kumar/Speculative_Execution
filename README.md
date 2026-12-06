@@ -2,6 +2,18 @@
 
 Educational CPU microarchitecture simulator with independent C++17 and Python implementations.
 
+## Motivation
+
+I wanted to understand how a CPU can get ahead of an unresolved branch without letting a wrong guess change the program's results.
+
+## Problem Statement
+
+Wrong-path work must be discarded while older valid instructions retire correctly.
+
+## Project Objectives
+
+Explore reorder buffers, branch recovery and ordered retirement.
+
 ## Architecture
 
 ```mermaid
